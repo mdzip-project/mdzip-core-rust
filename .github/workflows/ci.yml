@@ -18,7 +18,7 @@ jobs:
           - os: ubuntu-latest
             rust: "1.85"   # minimum supported (rust-version in Cargo.toml)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@master
         with:
           toolchain: ${{ matrix.rust }}
